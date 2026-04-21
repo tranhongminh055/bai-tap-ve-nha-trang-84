@@ -40,6 +40,9 @@ public class MyArrayAdapter extends ArrayAdapter<Phone> {
         // - textView
         TextView txtnamephone = convertView.findViewById(R.id.textView);
         txtnamephone.setText(myphone.getNamephone());
+        // - price TextView (new)
+        TextView txtPrice = convertView.findViewById(R.id.phonePrice);
+        txtPrice.setText(myphone.getPrice());
         return convertView;
 
     }

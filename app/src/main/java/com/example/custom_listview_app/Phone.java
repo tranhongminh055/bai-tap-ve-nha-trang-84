@@ -3,11 +3,20 @@ package com.example.custom_listview_app;
 public class Phone {
     private String namephone;
     private int imagephone;
+    private String price; // new field to hold the price text
 
     public Phone(String namephone, int imagephone) {
         this.namephone = namephone;
         this.imagephone = imagephone;
+        this.price = "";
 
+    }
+
+    // new constructor with price
+    public Phone(String namephone, int imagephone, String price) {
+        this.namephone = namephone;
+        this.imagephone = imagephone;
+        this.price = price;
     }
 
     public String getNamephone() {
@@ -23,6 +32,14 @@ public class Phone {
     public void setImagephone(int imagephone) {
         this.imagephone = imagephone;
 
+    }
+
+    public String getPrice() {
+        return price;
+    }
+
+    public void setPrice(String price) {
+        this.price = price;
     }
 
 }
